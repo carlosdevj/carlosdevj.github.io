@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Carlos Gabriel de Morais Leal, Desenvolvedor Full Stack e Analista de TI. Sistemas web em produção, projetos em andamento, trajetória e contato."
+  />
+  <title>Carlos Gabriel · Desenvolvedor Full Stack</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    if (localStorage.getItem("portfolio-theme") === "light") {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header sem borda em y=0; ganha superfície e separação ao rolar -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Início">Carlos Gabriel</a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#sobre" class="nav-link" data-i18n="nav.about">Sobre</a>
+        <a href="#projetos" class="nav-link" data-i18n="nav.projects">Projetos</a>
+        <a href="#em-andamento" class="nav-link" data-i18n="nav.wip">Em andamento</a>
+        <a href="#trajetoria" class="nav-link" data-i18n="nav.career">Trajetória</a>
+        <a href="#habilidades" class="nav-link" data-i18n="nav.skills">Habilidades</a>
+        <a href="#contato" class="nav-link" data-i18n="nav.contact">Contato</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Alternar para tema claro"
+          aria-pressed="false"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+        </button>
+
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="reading-progress" aria-hidden="true">
+      <div class="reading-progress-bar" id="readingProgressBar"></div>
+    </div>
+
+    <nav class="nav-mobile" id="mobileMenu" aria-label="Navegação mobile" hidden>
+      <a href="#sobre" class="mobile-link" data-i18n="nav.about">Sobre</a>
+      <a href="#projetos" class="mobile-link" data-i18n="nav.projects">Projetos</a>
+      <a href="#em-andamento" class="mobile-link" data-i18n="nav.wip">Em andamento</a>
+      <a href="#trajetoria" class="mobile-link" data-i18n="nav.career">Trajetória</a>
+      <a href="#habilidades" class="mobile-link" data-i18n="nav.skills">Habilidades</a>
+      <a href="#contato" class="mobile-link" data-i18n="nav.contact">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         ABERTURA ARQUITETÔNICA (HERO LIMPO)
+    ========================================================== -->
+    <section class="hero" aria-label="Apresentação">
+      <div class="container">
+        <h1 class="hero-title" data-i18n="hero.title">
+          Desenvolvedor Full Stack construindo sistemas web confiáveis para operações reais.
+        </h1>
+
+        <p class="hero-copy" data-i18n="hero.copy">
+          Carlos Gabriel de Morais Leal, Analista de TI na Norte Tech em Boa Vista, RR, com mais de 3,5 anos de experiência em tecnologia.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projetos" class="btn btn-primary" data-i18n="hero.ctaProjects">Explorar projetos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SOBRE MIM (ESPALHAMENTO EDITORIAL SEM CAIXAS DE KPI)
+    ========================================================== -->
+    <section class="section section-bordered" id="sobre">
+      <div class="container">
+        <h2 class="section-title" data-i18n="about.title">Sobre</h2>
+
+        <div class="about-layout reveal">
+          <div class="prose">
+            <p data-i18n="about.p1">
+              Sou Carlos Gabriel de Morais Leal, atualmente Analista de TI na Norte Tech Comercios e Serviços LTDA e estudante de Tecnologia em Análise e Desenvolvimento de Sistemas (TADS) no Instituto Federal de Roraima (IFRR).
+            </p>
+            <p data-i18n="about.p2">
+              Minha atuação cobre o ciclo completo de sistemas web: interfaces, APIs, modelagem de bancos de dados, regras de negócio, testes automatizados e sustentação em produção. A experiência anterior em suporte técnico fortalece meu olhar para diagnóstico rápido e uso real no dia a dia.
+            </p>
+            <p data-i18n="about.p3">
+              Em paralelo aos sistemas corporativos, desenvolvo o Kairus, uma plataforma própria de gestão financeira pessoal atualmente em fase de testes.
+            </p>
+          </div>
+
+          <dl class="facts-list">
+            <div class="fact-row">
+              <dt data-i18n="facts.roleLabel">Cargo atual</dt>
+              <dd data-i18n="facts.roleValue">Analista de TI · Norte Tech</dd>
+            </div>
+            <div class="fact-row">
+              <dt data-i18n="facts.expLabel">Experiência em TI</dt>
+              <dd data-i18n="facts.expValue">3,5+ anos (desde 2022)</dd>
+            </div>
+            <div class="fact-row">
+              <dt data-i18n="facts.prodLabel">Em produção</dt>
+              <dd data-i18n="facts.prodValue">2 sistemas corporativos</dd>
+            </div>
+            <div class="fact-row">
+              <dt data-i18n="facts.eduLabel">Graduação</dt>
+              <dd data-i18n="facts.eduValue">TADS no IFRR (prev. 2028)</dd>
+            </div>
+            <div class="fact-row">
+              <dt data-i18n="facts.langLabel">Idiomas</dt>
+              <dd data-i18n="facts.langValue">Português nativo · Inglês B1-B2</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SISTEMAS DESENVOLVIDOS + ÍNDICE DE ESTUDOS
+    ========================================================== -->
+    <section class="section section-bordered" id="projetos">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="projects.title">Sistemas desenvolvidos</h2>
+
+          <div class="filter-scroll">
+            <div class="filter-group" role="tablist" aria-label="Filtrar projetos">
+              <button class="filter-btn active" type="button" data-filter="todos" role="tab" aria-selected="true">
+                <span data-i18n="projects.filterAll">Todos</span>
+                <span class="filter-count">5</span>
+              </button>
+              <button class="filter-btn" type="button" data-filter="corporativo" role="tab" aria-selected="false">
+                <span data-i18n="projects.filterCorp">Corporativos</span>
+                <span class="filter-count">2</span>
+              </button>
+              <button class="filter-btn" type="button" data-filter="produto" role="tab" aria-selected="false">
+                <span data-i18n="projects.filterProduct">Produto próprio</span>
+                <span class="filter-count">3</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Stock RRE -->
+          <article class="project-card reveal" data-category="corporativo">
+            <p class="meta-line" data-i18n="projects.stock.meta">Em produção · 2025 · Sistema corporativo · Web</p>
+            <h3 class="item-title">Stock RRE</h3>
+            <p class="item-body" data-i18n="projects.stock.desc">
+              Gestão de estoque e patrimônio para controle de materiais, equipamentos, compras, fornecedores e movimentações com rastreabilidade completa de ativos.
+            </p>
+            <p class="meta-line stack-line">TypeScript · Node.js · Express · React · PostgreSQL · Tailwind CSS</p>
+            <div class="project-footer">
+              <button type="button" class="detail-trigger" data-modal="stock-rre" data-i18n="projects.viewDetails">
+                Ver detalhes →
+              </button>
+              <span class="meta-line" data-i18n="projects.privatePlanned">Repositório privado</span>
+            </div>
+          </article>
+
+          <!-- Inspector -->
+          <article class="project-card reveal" data-category="corporativo">
+            <p class="meta-line" data-i18n="projects.inspector.meta">Em produção · 2026 · Sistema corporativo · Web / PWA</p>
+            <h3 class="item-title">Inspector</h3>
+            <p class="item-body" data-i18n="projects.inspector.desc">
+              Execução e gestão de inspeções de saúde e segurança do trabalho com checklists digitais, evidências fotográficas, assinaturas, relatórios PDF e operação offline.
+            </p>
+            <p class="meta-line stack-line">TypeScript · Node.js · Express · React · PostgreSQL · PWA · Dexie.js</p>
+            <div class="project-footer">
+              <button type="button" class="detail-trigger" data-modal="inspector" data-i18n="projects.viewDetails">
+                Ver detalhes →
+              </button>
+              <span class="meta-line" data-i18n="projects.privatePlanned">Repositório privado</span>
+            </div>
+          </article>
+
+          <!-- Kairus -->
+          <article class="project-card reveal" data-category="produto">
+            <p class="meta-line" data-i18n="projects.kairus.meta">Em fase de testes · 2026 até o momento · Produto próprio · Web e Mobile</p>
+            <h3 class="item-title">Kairus</h3>
+            <p class="item-body" data-i18n="projects.kairus.desc">
+              Plataforma de gestão financeira pessoal para acompanhar receitas, despesas, contas, cartões, dívidas, recorrências e metas. Minha atuação cobre Web Full Stack, arquitetura, APIs, banco de dados, regras de negócio e testes.
+            </p>
+            <p class="meta-line" data-i18n="projects.kairus.credit">
+              Desenvolvimento Mobile (React Native e Expo) por Eric Freitas Sampaio.
+            </p>
+            <p class="meta-line stack-line">
+              TypeScript · Node.js · Fastify · React · TanStack Start · PostgreSQL · Drizzle ORM · Tailwind CSS · Docker
+            </p>
+            <div class="project-footer">
+              <button type="button" class="detail-trigger" data-modal="kairus" data-i18n="projects.viewDetails">
+                Ver detalhes →
+              </button>
+              <span class="meta-line">kairus.com.br</span>
+            </div>
+          </article>
+
+          <!-- Trilha -->
+          <article class="project-card reveal" data-category="produto">
+            <p class="meta-line" data-i18n="projects.trilha.meta">MVP funcional · 2026 · Projeto pessoal · Web local</p>
+            <h3 class="item-title">Trilha</h3>
+            <p class="item-body" data-i18n="projects.trilha.desc">
+              Gestor local de projetos que registra com data módulos, cronograma Gantt, tarefas, marcos, requisitos, bugs, demandas, releases, diário, histórico e relatórios em PDF, Markdown, CSV e JSON.
+            </p>
+            <p class="meta-line stack-line">
+              TypeScript · React · Vite · Fastify · Zod · SQLite · Drizzle ORM · pdfmake · Docker
+            </p>
+            <div class="project-footer">
+              <button type="button" class="detail-trigger" data-modal="trilha" data-i18n="projects.viewDetails">
+                Ver detalhes →
+              </button>
+              <span class="meta-line" data-i18n="projects.githubPlanned">Publicação no GitHub prevista</span>
+            </div>
+          </article>
+
+          <!-- Portfólio Profissional -->
+          <article class="project-card project-card-full reveal" data-category="produto">
+            <div class="project-full-main">
+              <p class="meta-line" data-i18n="projects.portfolio.meta">Em produção · 2026 · Projeto pessoal · Web</p>
+              <h3 class="item-title" data-i18n="projects.portfolio.title">Portfólio Profissional</h3>
+              <p class="item-body" data-i18n="projects.portfolio.desc">
+                Esta própria página, construída sem frameworks com foco em desempenho, acessibilidade, design system próprio (Obsidian Minimal), suporte bilíngue (PT/EN) e linhas do tempo responsivas.
+              </p>
+            </div>
+
+            <div class="project-full-side">
+              <p class="meta-line stack-line">HTML5 · CSS3 · JavaScript · Obsidian Minimal · i18n (PT/EN)</p>
+              <div class="project-footer">
+                <button type="button" class="detail-trigger" data-modal="portfolio" data-i18n="projects.viewDetails">
+                  Ver detalhes →
+                </button>
+                <span class="meta-line" data-i18n="projects.portfolio.here">Você está aqui</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-footnote reveal" data-i18n="projects.footnote">
+          Inspector e Stock RRE terão versões públicas adaptadas no GitHub, removendo dados internos, credenciais e integrações confidenciais.
+        </p>
+
+        <!-- Índice editorial de projetos de estudo (sem caixas repetitivas) -->
+        <div class="subblock reveal">
+          <div class="subblock-header">
+            <h3 class="subblock-title" data-i18n="study.title">Projetos de estudo</h3>
+            <p class="meta-line" data-i18n="study.note">Separados dos sistemas em produção</p>
+          </div>
+
+          <ul class="ledger-list">
+            <li class="ledger-row">
+              <div class="ledger-main">
+                <span class="ledger-name">Gallery Plus</span>
+                <p class="item-body" data-i18n="study.gallery">
+                  Organização de imagens e álbuns com upload, pesquisa e gerenciamento de arquivos.
+                </p>
+                <p class="meta-line">React · TypeScript · Fastify · Vite · Tailwind CSS · TanStack Query · Zod</p>
+              </div>
+              <div class="ledger-aside">
+                <span class="meta-line">2025 · Rocketseat</span>
+                <a href="https://github.com/carlosdevj/gallery-plus" target="_blank" rel="noreferrer" class="text-link">
+                  GitHub ↗
+                </a>
+              </div>
+            </li>
+
+            <li class="ledger-row">
+              <div class="ledger-main">
+                <span class="ledger-name">Bookstore API</span>
+                <p class="item-body" data-i18n="study.bookstore">
+                  API REST para gerenciamento de livros e autores com CRUD, filtros, paginação e tratamento de erros.
+                </p>
+                <p class="meta-line">JavaScript · Node.js · Express · MongoDB · Mongoose</p>
+              </div>
+              <div class="ledger-aside">
+                <span class="meta-line">2025 · Alura</span>
+                <a href="https://github.com/carlosdevj/bookstore-api" target="_blank" rel="noreferrer" class="text-link">
+                  GitHub ↗
+                </a>
+              </div>
+            </li>
+
+            <li class="ledger-row">
+              <div class="ledger-main">
+                <span class="ledger-name" data-i18n="study.clockTitle">Relógio Digital</span>
+                <p class="item-body" data-i18n="study.clock">
+                  Exercício de desenvolvimento web focado em manipulação do DOM e atualização em tempo real.
+                </p>
+                <p class="meta-line">HTML5 · CSS3 · JavaScript</p>
+              </div>
+              <div class="ledger-aside">
+                <span class="meta-line" data-i18n="study.webMeta">2024 · Fundamentos Web</span>
+                <a href="https://github.com/carlosdevj/relogioDigital" target="_blank" rel="noreferrer" class="text-link">
+                  GitHub ↗
+                </a>
+              </div>
+            </li>
+
+            <li class="ledger-row">
+              <div class="ledger-main">
+                <span class="ledger-name" data-i18n="study.imcTitle">Calculadora IMC</span>
+                <p class="item-body" data-i18n="study.imc">
+                  Exercício de programação web para cálculo e classificação do índice de massa corporal.
+                </p>
+                <p class="meta-line">HTML5 · CSS3 · JavaScript</p>
+              </div>
+              <div class="ledger-aside">
+                <span class="meta-line" data-i18n="study.webMeta">2024 · Fundamentos Web</span>
+                <span class="meta-line" data-i18n="common.private">Privado</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJETO EM ANDAMENTO (LINHA DO TEMPO HORIZONTAL DE MARCOS)
+    ========================================================== -->
+    <section class="section section-bordered" id="em-andamento">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="wip.title">Em andamento</h2>
+          <p class="meta-line" data-i18n="wip.note">Etapas qualitativas de evolução</p>
+        </div>
+
+        <article class="wip-stage reveal">
+          <div class="wip-header">
+            <div>
+              <p class="meta-line" data-i18n="wip.kairus.meta">Fase de testes · 2026 até o momento · Produto próprio</p>
+              <h3 class="item-title" data-i18n="wip.kairus.title">Kairus: gestão financeira pessoal</h3>
+              <p class="item-body wip-desc" data-i18n="wip.kairus.desc">
+                Validação dos fluxos financeiros, correção de inconsistências e refinamento da experiência de uso antes da preparação de infraestrutura para lançamento público.
+              </p>
+            </div>
+            <span class="meta-line">kairus.com.br</span>
+          </div>
+
+          <ol class="milestone-timeline" aria-label="Etapas do projeto Kairus">
+            <li class="milestone is-done">
+              <span class="milestone-node" aria-hidden="true"></span>
+              <span class="milestone-label" data-i18n="wip.kairus.m1Title">Implementado</span>
+              <p class="milestone-detail" data-i18n="wip.kairus.m1Desc">
+                Arquitetura, API, banco de dados, autenticação, módulos financeiros, aplicação Web, base Mobile, importação e exportação, notificações e painel administrativo.
+              </p>
+            </li>
+            <li class="milestone is-current">
+              <span class="milestone-node" aria-hidden="true"></span>
+              <span class="milestone-label" data-i18n="wip.kairus.m2Title">Em andamento</span>
+              <p class="milestone-detail" data-i18n="wip.kairus.m2Desc">
+                Testes, validação de funcionalidades, correção de inconsistências e aprimoramento da experiência do usuário.
+              </p>
+            </li>
+            <li class="milestone">
+              <span class="milestone-node" aria-hidden="true"></span>
+              <span class="milestone-label" data-i18n="wip.kairus.m3Title">Previsto</span>
+              <p class="milestone-detail" data-i18n="wip.kairus.m3Desc">
+                Finalização da validação, preparação da infraestrutura de produção e lançamento público.
+              </p>
+            </li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TRAJETÓRIA (LINHA DO TEMPO VERTICAL) + CERTIFICAÇÕES
+    ========================================================== -->
+    <section class="section section-bordered" id="trajetoria">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="career.title">Experiência e formação</h2>
+
+          <div class="filter-scroll">
+            <div class="filter-group" role="tablist" aria-label="Filtrar linha do tempo">
+              <button class="timeline-filter active" type="button" data-timeline="todos" role="tab" aria-selected="true">
+                <span data-i18n="career.filterAll">Tudo</span>
+                <span class="filter-count">6</span>
+              </button>
+              <button class="timeline-filter" type="button" data-timeline="experiencia" role="tab" aria-selected="false">
+                <span data-i18n="career.filterExp">Experiência</span>
+                <span class="filter-count">4</span>
+              </button>
+              <button class="timeline-filter" type="button" data-timeline="formacao" role="tab" aria-selected="false">
+                <span data-i18n="career.filterEdu">Formação</span>
+                <span class="filter-count">2</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <ol class="timeline" id="careerTimeline">
+          <li class="timeline-item is-active reveal" data-type="experiencia">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-period">
+              <span class="meta-line" data-i18n="career.r1.period">Out 2026 até o momento</span>
+              <span class="meta-subtle" data-i18n="career.typeExp">Experiência</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="item-title" data-i18n="career.r1.role">Analista de TI (Desenvolvedor Full Stack)</h3>
+              <p class="meta-line timeline-org" data-i18n="career.r1.org">Norte Tech Comercios e Serviços LTDA · Boa Vista, RR · Presencial</p>
+              <ul class="timeline-bullets">
+                <li data-i18n="career.r1.b1">Desenvolvimento e manutenção de sistemas web, interfaces, APIs e regras de negócio.</li>
+                <li data-i18n="career.r1.b2">Modelagem de bancos de dados, testes automatizados e correção de falhas e vulnerabilidades.</li>
+                <li data-i18n="career.r1.b3">Elaboração e manutenção de documentação técnica para processos corporativos.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-type="experiencia">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-period">
+              <span class="meta-line" data-i18n="career.r2.period">Fev 2025 a Out 2026</span>
+              <span class="meta-subtle" data-i18n="career.typeExp">Experiência</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="item-title" data-i18n="career.r2.role">Estagiário de Nível Superior em Tecnologia da Informação</h3>
+              <p class="meta-line timeline-org">Âmbar Energia RR / Roraima Energia · Boa Vista, RR</p>
+              <ul class="timeline-bullets">
+                <li data-i18n="career.r2.b1">Desenvolvimento e manutenção de sistemas internos e digitalização de processos corporativos.</li>
+                <li data-i18n="career.r2.b2">Suporte técnico aos colaboradores, diagnóstico de hardware, software e conectividade.</li>
+                <li data-i18n="career.r2.b3">Instalação e configuração de sistemas, equipamentos e gerenciamento de acessos.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item is-active reveal" data-type="formacao">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-period">
+              <span class="meta-line" data-i18n="career.e1.period">Jan 2025 a 2028</span>
+              <span class="meta-subtle" data-i18n="career.typeEdu">Formação</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="item-title" data-i18n="career.e1.role">Tecnologia em Análise e Desenvolvimento de Sistemas (TADS)</h3>
+              <p class="meta-line timeline-org" data-i18n="career.e1.org">Instituto Federal de Roraima (IFRR) · Graduação em andamento</p>
+              <p class="item-body" data-i18n="career.e1.summary">
+                Formação superior focada em engenharia de software, modelagem de dados, redes, programação orientada a objetos e arquitetura de aplicações.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-type="experiencia">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-period">
+              <span class="meta-line" data-i18n="career.r3.period">Jan 2024 a Dez 2024</span>
+              <span class="meta-subtle" data-i18n="career.typeExp">Experiência</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="item-title" data-i18n="career.r3.role">Estagiário de Nível Médio em Tecnologia da Informação</h3>
+              <p class="meta-line timeline-org">Roraima Energia · Boa Vista, RR</p>
+              <ul class="timeline-bullets">
+                <li data-i18n="career.r3.b1">Manutenção preventiva e corretiva de computadores e substituição de componentes.</li>
+                <li data-i18n="career.r3.b2">Preparação de estações de trabalho, instalação de softwares corporativos e suporte presencial e remoto.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-type="experiencia">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-period">
+              <span class="meta-line" data-i18n="career.r4.period">Ago 2022 a Ago 2023</span>
+              <span class="meta-subtle" data-i18n="career.typeExp">Experiência</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="item-title" data-i18n="career.r4.role">Jovem Aprendiz em Tecnologia da Informação</h3>
+              <p class="meta-line timeline-org">Roraima Energia · Boa Vista, RR</p>
+              <ul class="timeline-bullets">
+                <li data-i18n="career.r4.b1">Atendimento e suporte técnico de primeiro nível, registro e acompanhamento de chamados.</li>
+                <li data-i18n="career.r4.b2">Manutenção básica de equipamentos, instalação de softwares e apoio aos usuários.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal" data-type="formacao">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-period">
+              <span class="meta-line">2022 a 2024</span>
+              <span class="meta-subtle" data-i18n="career.typeEdu">Formação</span>
+            </div>
+            <div class="timeline-content">
+              <h3 class="item-title" data-i18n="career.e2.role">Ensino Médio</h3>
+              <p class="meta-line timeline-org" data-i18n="career.e2.org">Escola Estadual Monteiro Lobato · Concluído</p>
+            </div>
+          </li>
+        </ol>
+
+        <!-- Cursos e certificações em índice limpo -->
+        <div class="subblock reveal">
+          <div class="subblock-header">
+            <h3 class="subblock-title" data-i18n="certs.title">Cursos e certificações</h3>
+            <p class="meta-line" data-i18n="certs.note">27 certificados verificados · 1.430 h+ documentadas · 5 instituições</p>
+          </div>
+
+          <ul class="ledger-list">
+            <li class="ledger-row">
+              <div class="ledger-main">
+                <span class="ledger-name">Alura</span>
+                <p class="item-body" data-i18n="certs.alura.desc">
+                  JavaScript, Node.js, APIs REST com Express e MongoDB, ORM Sequelize, WebSockets, Swagger/OpenAPI, testes automatizados e JWT.
+                </p>
+              </div>
+              <div class="ledger-aside">
+                <span class="meta-line" data-i18n="certs.alura.meta">21 cursos · 175 h · 2025</span>
+                <div class="ledger-links">
+                  <button type="button" class="detail-trigger" data-modal="alura-courses" data-i18n="certs.alura.listBtn">
+                    Ver 21 cursos →
+                  </button>
+                  <a
+                    href="https://drive.google.com/drive/folders/1hRwKFAj726oUlTVqfjTPAcKAtDnUXT5l"
+                    target="_blank"
+                    rel="noreferrer"
+                    class="text-link"
+                  >
+                    Drive ↗
+                  </a>
+                </div>
+              </div>
+            </li>
+
+            <li class="ledger-row">
+              <div class="ledger-main">
+                <span class="ledger-name">Rocketseat</span>
+                <p class="item-body" data-i18n="certs.rocket.desc">
+                  Extensão em React: hooks, Context API, Vite, Tailwind CSS, React Query, Radix UI, NUQS, Zod e deploy.
+                </p>
+              </div>
+              <div class="ledger-aside">
+                <span class="meta-line" data-i18n="certs.rocket.meta">1 extensão · 35 h · 2025</span>
+                <a
+                  href="https://drive.google.com/file/d/1-hUT87q5X1iLCBfN-juHr8zBLOD_ryH4/view"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="text-link"
+                  data-i18n="certs.viewCert"
+                >
+                  Certificado ↗
+                </a>
+              </div>
+            </li>
+
+            <li class="ledger-row">
+              <div class="ledger-main">
+                <span class="ledger-name">SENAI</span>
+                <p class="item-body" data-i18n="certs.senai.desc">
+                  Assistente Administrativo (1.000 h, aprendizagem industrial) e Operador de Computador (160 h, fundamentos de TI).
+                </p>
+              </div>
+              <div class="ledger-aside">
+                <span class="meta-line" data-i18n="certs.senai.meta">2 cursos · 1.160 h · 2022 a 2023</span>
+                <a
+                  href="https://drive.google.com/drive/folders/112IYH9NQJ4ckIPzCdQfrNVt5Bjj5jQtL"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="text-link"
+                  data-i18n="certs.viewCerts"
+                >
+                  Certificados ↗
+                </a>
+              </div>
+            </li>
+
+            <li class="ledger-row">
+              <div class="ledger-main">
+                <span class="ledger-name">SENAC</span>
+                <p class="item-body" data-i18n="certs.senac.desc">
+                  Lógica de Programação, aperfeiçoamento profissional em algoritmos estruturados.
+                </p>
+              </div>
+              <div class="ledger-aside">
+                <span class="meta-line" data-i18n="certs.senac.meta">1 curso · 60 h · 2023</span>
+                <a
+                  href="https://drive.google.com/file/d/1aylTRJ0CC8KwHU8ZmN91cLQYa6-TYYss/view"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="text-link"
+                  data-i18n="certs.viewCert"
+                >
+                  Certificado ↗
+                </a>
+              </div>
+            </li>
+
+            <li class="ledger-row">
+              <div class="ledger-main">
+                <span class="ledger-name">Cisco Networking Academy</span>
+                <p class="item-body" data-i18n="certs.cisco.desc">
+                  Começando com o Cisco Packet Tracer e Fundamentos do Hardware do Computador (via SENAI-RR).
+                </p>
+              </div>
+              <div class="ledger-aside">
+                <span class="meta-line" data-i18n="certs.cisco.meta">2 cursos · 2024</span>
+                <a
+                  href="https://drive.google.com/drive/folders/1tmhNbw5_6JtWQuyOQHxKyNoVuWx3LwEh"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="text-link"
+                  data-i18n="certs.viewCerts"
+                >
+                  Certificados ↗
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HABILIDADES E STACK (MATRIZ TIPOGRÁFICA LIMPA)
+    ========================================================== -->
+    <section class="section section-bordered" id="habilidades">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" data-i18n="skills.title">Habilidades e stack</h2>
+          <p class="meta-line" data-i18n="skills.langs">Português nativo · Inglês intermediário (B1-B2)</p>
+        </div>
+
+        <div class="skills-matrix">
+          <div class="skill-column reveal">
+            <h3 class="item-title" data-i18n="skills.g1">Stack principal</h3>
+            <dl class="skill-rows">
+              <div><dt>TypeScript, JavaScript</dt><dd data-i18n="skills.tLangs">Linguagens</dd></div>
+              <div><dt>Node.js</dt><dd>Runtime</dd></div>
+              <div><dt>React</dt><dd data-i18n="skills.tUi">Biblioteca de UI</dd></div>
+              <div><dt>Fastify, Express</dt><dd>Backend</dd></div>
+              <div><dt>PostgreSQL</dt><dd data-i18n="skills.tDb">Banco de dados</dd></div>
+              <div><dt>Docker, Git</dt><dd data-i18n="skills.tInfra">Infra e versão</dd></div>
+            </dl>
+          </div>
+
+          <div class="skill-column reveal">
+            <h3 class="item-title" data-i18n="skills.g2">Frameworks, testes e persistência</h3>
+            <dl class="skill-rows">
+              <div><dt>HTML5, CSS3, SQL</dt><dd data-i18n="skills.tCore">Fundamentos</dd></div>
+              <div><dt>TanStack Start, Tailwind CSS</dt><dd>Web e UI</dd></div>
+              <div><dt>Jest, Vitest, Playwright</dt><dd data-i18n="skills.tTests">Testes</dd></div>
+              <div><dt>MongoDB, SQLite</dt><dd data-i18n="skills.tPersist">Persistência</dd></div>
+              <div><dt>IndexedDB, PWA (Workbox)</dt><dd>Offline-first</dd></div>
+              <div><dt>Java</dt><dd data-i18n="skills.tAcademic">Acadêmico</dd></div>
+            </dl>
+          </div>
+
+          <div class="skill-column reveal">
+            <h3 class="item-title" data-i18n="skills.g3">Bibliotecas e ferramentas</h3>
+            <p class="item-body skill-paragraph">
+              Drizzle ORM, Knex.js, Sequelize, Mongoose, Zod, TanStack Query, React Hook Form, React Router, Radix UI, Axios, Socket.IO, Dexie.js, Awilix, Argon2, Helmet, Pino, PDF-lib, Puppeteer, Sharp, Vite, pnpm, Turborepo, ESLint, Biome, Swagger e OpenAPI.
+            </p>
+          </div>
+
+          <div class="skill-column reveal">
+            <h3 class="item-title" data-i18n="skills.g4">Engenharia e suporte de TI</h3>
+            <dl class="skill-rows">
+              <div><dt data-i18n="skills.e1">Arquitetura modular e MVC</dt><dd data-i18n="skills.tArch">Arquitetura</dd></div>
+              <div><dt data-i18n="skills.e2">APIs REST, WebSockets e JWT</dt><dd>Backend</dd></div>
+              <div><dt data-i18n="skills.e3">Modelagem relacional e migrações</dt><dd data-i18n="skills.tData">Dados</dd></div>
+              <div><dt data-i18n="skills.e4">Testes unitários, integração e E2E</dt><dd data-i18n="skills.tQuality">Qualidade</dd></div>
+              <div><dt data-i18n="skills.e5">Scrum, requisitos e documentação</dt><dd data-i18n="skills.tProduct">Produto</dd></div>
+              <div><dt data-i18n="skills.e6">Hardware, Windows, redes e suporte</dt><dd data-i18n="skills.tSupport">Suporte TI</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTATO
+    ========================================================== -->
+    <section class="section section-bordered" id="contato">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h2 class="section-title" data-i18n="contact.title">Contato</h2>
+            <p class="item-body contact-lead" data-i18n="contact.lead">
+              Fique à vontade para entrar em contato sobre projetos, tecnologia ou networking profissional.
+            </p>
+
+            <div class="email-box">
+              <span class="email-address" id="emailText">carlos.gabrieldevj@gmail.com</span>
+              <button class="btn btn-secondary btn-small" id="copyEmailBtn" type="button" data-i18n="contact.copyEmail">
+                Copiar e-mail
+              </button>
+            </div>
+
+            <ul class="social-list" aria-label="Canais de contato">
+              <li>
+                <a href="https://github.com/carlosdevj" target="_blank" rel="noreferrer" class="social-link">
+                  <span>GitHub</span>
+                  <span class="meta-line">github.com/carlosdevj ↗</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/carlos-gabriel-de-morais-leal-460447359/"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="social-link"
+                >
+                  <span>LinkedIn</span>
+                  <span class="meta-line">Carlos Gabriel de Morais Leal ↗</span>
+                </a>
+              </li>
+              <li class="social-static">
+                <span data-i18n="contact.location">Localização</span>
+                <span class="meta-line">Boa Vista, Roraima, Brasil</span>
+              </li>
+              <li class="social-static">
+                <span data-i18n="contact.resume">Currículo em PDF</span>
+                <span class="meta-line" data-i18n="contact.resumeStatus">Em atualização</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-field">
+              <label for="nome" data-i18n="contact.formName">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Como posso te chamar?" required />
+            </div>
+
+            <div class="form-field">
+              <label for="email" data-i18n="contact.formEmail">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="mensagem" data-i18n="contact.formMsg">Mensagem</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="5"
+                placeholder="Escreva sua mensagem..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary" data-i18n="contact.formSend">Enviar por e-mail</button>
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="meta-line">© <span id="currentYear">2026</span> Carlos Gabriel de Morais Leal</p>
+      <a href="#topo" class="text-link" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Voltar ao topo" aria-hidden="true" tabindex="-1">
+    ↑
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toastMessage"></span>
+  </div>
+
+  <dialog class="detail-modal" id="detailModal" aria-labelledby="modalTitle">
+    <div class="modal-header">
+      <div>
+        <p class="meta-line" id="modalMeta"></p>
+        <h3 class="modal-title" id="modalTitle"></h3>
+      </div>
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Fechar">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
