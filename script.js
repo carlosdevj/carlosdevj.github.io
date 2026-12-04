@@ -468,11 +468,6 @@
       }
     },
     trilha: {
-      preview: {
-        light: "assets/previews/trilha-light.png",
-        dark: "assets/previews/trilha-dark.png",
-        alt: "Trilha"
-      },
       pt: {
         meta: "2026 · Projeto pessoal · Web local · Publicado no GitHub",
         title: "Trilha: gestão e histórico de projetos",
@@ -513,11 +508,6 @@
       }
     },
     "design-system": {
-      preview: {
-        light: "assets/previews/design-system-light.png",
-        dark: "assets/previews/design-system-dark.png",
-        alt: "Obsidian & Paper Minimal"
-      },
       pt: {
         meta: "v4.0.0 · 2026 · Design system · Publicado no GitHub",
         title: "Obsidian & Paper Minimal (Design System)",
@@ -556,11 +546,6 @@
       }
     },
     portfolio: {
-      preview: {
-        light: "assets/previews/portfolio-light.png",
-        dark: "assets/previews/portfolio-dark.png",
-        alt: "Portfólio Profissional"
-      },
       pt: {
         meta: "2026 · Projeto pessoal · Web · Em produção",
         title: "Portfólio Profissional (Obsidian Minimal)",
@@ -724,19 +709,9 @@
         </table>
       `;
     } else if (modalData[modalKey]) {
-      const item = modalData[modalKey];
-      const entry = item[currentLang];
+      const entry = modalData[modalKey][currentLang];
       modalMeta.textContent = entry.meta;
       modalTitle.textContent = entry.title;
-
-      const previewHtml = item.preview
-        ? `
-          <div class="modal-preview">
-            <img src="${item.preview.light}" alt="${item.preview.alt}" class="preview-img preview-img-light" width="1280" height="800" />
-            <img src="${item.preview.dark}" alt="${item.preview.alt}" class="preview-img preview-img-dark" width="1280" height="800" />
-          </div>
-        `
-        : "";
 
       const featuresHtml = entry.features.map((feat) => `<li>${feat}</li>`).join("");
       const stackText = entry.tags.join(" · ");
@@ -750,7 +725,6 @@
         : "";
 
       modalBody.innerHTML = `
-        ${previewHtml}
         <div>
           <p class="item-body">${entry.overview}</p>
         </div>

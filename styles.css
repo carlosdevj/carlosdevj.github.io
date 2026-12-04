@@ -1386,15 +1386,6 @@ textarea {
   margin-bottom: 8px;
 }
 
-.modal-preview {
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border);
-  background-color: var(--bg-subtle);
-}
-
 .modal-links {
   display: flex;
   align-items: center;
