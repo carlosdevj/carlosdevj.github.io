@@ -439,7 +439,7 @@
       pt: {
         meta: "2026 até o momento · Produto próprio e projeto acadêmico · Fase de testes",
         title: "Kairus: gestão financeira pessoal",
-        overview: "Plataforma de gestão financeira pessoal (kairus.com.br) para acompanhamento de receitas, despesas, contas, cartões, dívidas, recorrências e metas financeiras.",
+        overview: "Plataforma de gestão financeira pessoal para acompanhamento de receitas, despesas, contas, cartões, dívidas, recorrências e metas financeiras.",
         featuresTitle: "Minha atuação e escopo entregue",
         features: [
           "Desenvolvimento Web Full Stack, arquitetura modular, APIs REST e banco relacional.",
@@ -454,7 +454,7 @@
       en: {
         meta: "2026 to present · Own product and academic project · Testing phase",
         title: "Kairus: personal finance management",
-        overview: "Personal finance platform (kairus.com.br) designed to organize income, expenses, accounts, credit cards, debts, recurring transactions, and financial goals.",
+        overview: "Personal finance platform designed to organize income, expenses, accounts, credit cards, debts, recurring transactions, and financial goals.",
         featuresTitle: "My scope and implemented modules",
         features: [
           "Web Full Stack development, modular architecture, REST APIs, and PostgreSQL schema.",
