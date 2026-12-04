@@ -165,7 +165,7 @@
             <div class="filter-group" role="tablist" aria-label="Filtrar projetos">
               <button class="filter-btn active" type="button" data-filter="todos" role="tab" aria-selected="true">
                 <span data-i18n="projects.filterAll">Todos</span>
-                <span class="filter-count">5</span>
+                <span class="filter-count">6</span>
               </button>
               <button class="filter-btn" type="button" data-filter="corporativo" role="tab" aria-selected="false">
                 <span data-i18n="projects.filterCorp">Corporativos</span>
@@ -173,7 +173,7 @@
               </button>
               <button class="filter-btn" type="button" data-filter="produto" role="tab" aria-selected="false">
                 <span data-i18n="projects.filterProduct">Produto próprio</span>
-                <span class="filter-count">3</span>
+                <span class="filter-count">4</span>
               </button>
             </div>
           </div>
@@ -182,6 +182,24 @@
         <div class="projects-grid" id="projectsGrid">
           <!-- Stock RRE -->
           <article class="project-card reveal" data-category="corporativo">
+            <button type="button" class="project-preview" data-modal="stock-rre" aria-label="Pré-visualização do projeto Stock RRE">
+              <img
+                src="assets/previews/stock-rre-light.png"
+                alt="Tela principal ilustrativa do Stock RRE em tema claro"
+                class="preview-img preview-img-light"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+              <img
+                src="assets/previews/stock-rre-dark.png"
+                alt="Tela principal ilustrativa do Stock RRE em tema escuro"
+                class="preview-img preview-img-dark"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+            </button>
             <p class="meta-line" data-i18n="projects.stock.meta">Em produção · 2025 · Sistema corporativo · Web</p>
             <h3 class="item-title">Stock RRE</h3>
             <p class="item-body" data-i18n="projects.stock.desc">
@@ -198,6 +216,24 @@
 
           <!-- Inspector -->
           <article class="project-card reveal" data-category="corporativo">
+            <button type="button" class="project-preview" data-modal="inspector" aria-label="Pré-visualização do projeto Inspector">
+              <img
+                src="assets/previews/inspector-light.png"
+                alt="Tela principal ilustrativa do Inspector em tema claro"
+                class="preview-img preview-img-light"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+              <img
+                src="assets/previews/inspector-dark.png"
+                alt="Tela principal ilustrativa do Inspector em tema escuro"
+                class="preview-img preview-img-dark"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+            </button>
             <p class="meta-line" data-i18n="projects.inspector.meta">Em produção · 2026 · Sistema corporativo · Web / PWA</p>
             <h3 class="item-title">Inspector</h3>
             <p class="item-body" data-i18n="projects.inspector.desc">
@@ -214,6 +250,24 @@
 
           <!-- Kairus -->
           <article class="project-card reveal" data-category="produto">
+            <button type="button" class="project-preview" data-modal="kairus" aria-label="Pré-visualização do projeto Kairus">
+              <img
+                src="assets/previews/kairus-light.png"
+                alt="Tela principal ilustrativa do Kairus em tema claro"
+                class="preview-img preview-img-light"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+              <img
+                src="assets/previews/kairus-dark.png"
+                alt="Tela principal ilustrativa do Kairus em tema escuro"
+                class="preview-img preview-img-dark"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+            </button>
             <p class="meta-line" data-i18n="projects.kairus.meta">Em fase de testes · 2026 até o momento · Produto próprio · Web e Mobile</p>
             <h3 class="item-title">Kairus</h3>
             <p class="item-body" data-i18n="projects.kairus.desc">
@@ -235,7 +289,25 @@
 
           <!-- Trilha -->
           <article class="project-card reveal" data-category="produto">
-            <p class="meta-line" data-i18n="projects.trilha.meta">MVP funcional · 2026 · Projeto pessoal · Web local</p>
+            <button type="button" class="project-preview" data-modal="trilha" aria-label="Pré-visualização do projeto Trilha">
+              <img
+                src="assets/previews/trilha-light.png"
+                alt="Tela principal do Trilha em tema claro (Iris)"
+                class="preview-img preview-img-light"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+              <img
+                src="assets/previews/trilha-dark.png"
+                alt="Tela principal do Trilha em tema escuro (Amethyst)"
+                class="preview-img preview-img-dark"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+            </button>
+            <p class="meta-line" data-i18n="projects.trilha.meta">No GitHub · 2026 · Projeto pessoal · Web local</p>
             <h3 class="item-title">Trilha</h3>
             <p class="item-body" data-i18n="projects.trilha.desc">
               Gestor local de projetos que registra com data módulos, cronograma Gantt, tarefas, marcos, requisitos, bugs, demandas, releases, diário, histórico e relatórios em PDF, Markdown, CSV e JSON.
@@ -247,27 +319,92 @@
               <button type="button" class="detail-trigger" data-modal="trilha" data-i18n="projects.viewDetails">
                 Ver detalhes →
               </button>
-              <span class="meta-line" data-i18n="projects.githubPlanned">Publicação no GitHub prevista</span>
+              <div class="project-links">
+                <a href="https://carlosdevj.github.io/trilha/" target="_blank" rel="noreferrer" class="text-link" data-i18n="projects.demo">
+                  Demo ↗
+                </a>
+                <a href="https://github.com/carlosdevj/trilha" target="_blank" rel="noreferrer" class="text-link">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Obsidian & Paper Minimal (Design System) -->
+          <article class="project-card reveal" data-category="produto">
+            <button type="button" class="project-preview" data-modal="design-system" aria-label="Pré-visualização do Obsidian &amp; Paper Minimal Design System">
+              <img
+                src="assets/previews/design-system-light.png"
+                alt="Tela principal do Obsidian &amp; Paper Minimal em tema claro (Paper)"
+                class="preview-img preview-img-light"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+              <img
+                src="assets/previews/design-system-dark.png"
+                alt="Tela principal do Obsidian &amp; Paper Minimal em tema escuro (Obsidian)"
+                class="preview-img preview-img-dark"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+            </button>
+            <p class="meta-line" data-i18n="projects.designSystem.meta">v4.0.0 · No GitHub · 2026 · Design system · Web e Mobile</p>
+            <h3 class="item-title">Obsidian &amp; Paper Minimal</h3>
+            <p class="item-body" data-i18n="projects.designSystem.desc">
+              Design system arquitetônico em quatro temas verificados (Obsidian, Paper, Amethyst e Iris), com tokens W3C DTCG, auditoria automática de 188 pares WCAG 2.2, componentes acessíveis e preset Tailwind CSS.
+            </p>
+            <p class="meta-line stack-line">
+              W3C DTCG · CSS Custom Properties · JavaScript ESM · Tailwind Preset · WCAG 2.2 AA
+            </p>
+            <div class="project-footer">
+              <button type="button" class="detail-trigger" data-modal="design-system" data-i18n="projects.viewDetails">
+                Ver detalhes →
+              </button>
+              <div class="project-links">
+                <a href="https://github.com/carlosdevj/design-system-cgmleal" target="_blank" rel="noreferrer" class="text-link">
+                  GitHub ↗
+                </a>
+              </div>
             </div>
           </article>
 
           <!-- Portfólio Profissional -->
-          <article class="project-card project-card-full reveal" data-category="produto">
-            <div class="project-full-main">
-              <p class="meta-line" data-i18n="projects.portfolio.meta">Em produção · 2026 · Projeto pessoal · Web</p>
-              <h3 class="item-title" data-i18n="projects.portfolio.title">Portfólio Profissional</h3>
-              <p class="item-body" data-i18n="projects.portfolio.desc">
-                Esta própria página, construída sem frameworks com foco em desempenho, acessibilidade, design system próprio (Obsidian Minimal), suporte bilíngue (PT/EN) e linhas do tempo responsivas.
-              </p>
-            </div>
-
-            <div class="project-full-side">
-              <p class="meta-line stack-line">HTML5 · CSS3 · JavaScript · Obsidian Minimal · i18n (PT/EN)</p>
-              <div class="project-footer">
-                <button type="button" class="detail-trigger" data-modal="portfolio" data-i18n="projects.viewDetails">
-                  Ver detalhes →
-                </button>
+          <article class="project-card reveal" data-category="produto">
+            <button type="button" class="project-preview" data-modal="portfolio" aria-label="Pré-visualização do Portfólio Profissional">
+              <img
+                src="assets/previews/portfolio-light.png"
+                alt="Tela principal do Portfólio Profissional em tema claro (Paper)"
+                class="preview-img preview-img-light"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+              <img
+                src="assets/previews/portfolio-dark.png"
+                alt="Tela principal do Portfólio Profissional em tema escuro (Obsidian)"
+                class="preview-img preview-img-dark"
+                loading="lazy"
+                width="1280"
+                height="800"
+              />
+            </button>
+            <p class="meta-line" data-i18n="projects.portfolio.meta">Em produção · 2026 · Projeto pessoal · Web</p>
+            <h3 class="item-title" data-i18n="projects.portfolio.title">Portfólio Profissional</h3>
+            <p class="item-body" data-i18n="projects.portfolio.desc">
+              Esta própria página, construída sem frameworks com foco em desempenho, acessibilidade, design system próprio (Obsidian Minimal), suporte bilíngue (PT/EN) e linhas do tempo responsivas.
+            </p>
+            <p class="meta-line stack-line">HTML5 · CSS3 · JavaScript · Obsidian Minimal · i18n (PT/EN)</p>
+            <div class="project-footer">
+              <button type="button" class="detail-trigger" data-modal="portfolio" data-i18n="projects.viewDetails">
+                Ver detalhes →
+              </button>
+              <div class="project-links">
                 <span class="meta-line" data-i18n="projects.portfolio.here">Você está aqui</span>
+                <a href="https://github.com/carlosdevj/carlosdevj.github.io" target="_blank" rel="noreferrer" class="text-link">
+                  GitHub ↗
+                </a>
               </div>
             </div>
           </article>

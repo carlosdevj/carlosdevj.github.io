@@ -39,12 +39,15 @@
       "projects.kairus.meta": "Em fase de testes · 2026 até o momento · Produto próprio · Web e Mobile",
       "projects.kairus.desc": "Plataforma de gestão financeira pessoal para acompanhar receitas, despesas, contas, cartões, dívidas, recorrências e metas. Minha atuação cobre Web Full Stack, arquitetura, APIs, banco de dados, regras de negócio e testes.",
       "projects.kairus.credit": "Desenvolvimento Mobile (React Native e Expo) por Eric Freitas Sampaio.",
-      "projects.trilha.meta": "MVP funcional · 2026 · Projeto pessoal · Web local",
+      "projects.trilha.meta": "No GitHub · 2026 · Projeto pessoal · Web local",
       "projects.trilha.desc": "Gestor local de projetos que registra com data módulos, cronograma Gantt, tarefas, marcos, requisitos, bugs, demandas, releases, diário, histórico e relatórios em PDF, Markdown, CSV e JSON.",
+      "projects.designSystem.meta": "v4.0.0 · No GitHub · 2026 · Design system · Web e Mobile",
+      "projects.designSystem.desc": "Design system arquitetônico em quatro temas verificados (Obsidian, Paper, Amethyst e Iris), com tokens W3C DTCG, auditoria automática de 188 pares WCAG 2.2, componentes acessíveis e preset Tailwind CSS.",
       "projects.portfolio.meta": "Em produção · 2026 · Projeto pessoal · Web",
       "projects.portfolio.title": "Portfólio Profissional",
       "projects.portfolio.desc": "Esta própria página, construída sem frameworks com foco em desempenho, acessibilidade, design system próprio (Obsidian Minimal), suporte bilíngue (PT/EN) e linhas do tempo responsivas.",
       "projects.portfolio.here": "Você está aqui",
+      "projects.demo": "Demo ↗",
       "projects.viewDetails": "Ver detalhes →",
       "projects.privatePlanned": "Repositório privado",
       "projects.githubPlanned": "Publicação no GitHub prevista",
@@ -204,12 +207,15 @@
       "projects.kairus.meta": "In testing · 2026 to present · Own product · Web & Mobile",
       "projects.kairus.desc": "Personal finance platform for tracking income, expenses, accounts, credit cards, debts, recurring bills, and goals. My scope covers Web Full Stack, architecture, APIs, database, business rules, and testing.",
       "projects.kairus.credit": "Mobile development (React Native and Expo) by Eric Freitas Sampaio.",
-      "projects.trilha.meta": "Working MVP · 2026 · Personal project · Local web",
+      "projects.trilha.meta": "On GitHub · 2026 · Personal project · Local web",
       "projects.trilha.desc": "Local-first project logbook tracking dated modules, Gantt schedule, tasks, milestones, requirements, bugs, extra demands, releases, journal, history, and PDF, Markdown, CSV, and JSON reports.",
+      "projects.designSystem.meta": "v4.0.0 · On GitHub · 2026 · Design system · Web & Mobile",
+      "projects.designSystem.desc": "Architectural design system across four verified themes (Obsidian, Paper, Amethyst, and Iris), featuring W3C DTCG tokens, automated 188-pair WCAG 2.2 contrast checks, accessible components, and a Tailwind CSS preset.",
       "projects.portfolio.meta": "In production · 2026 · Personal project · Web",
       "projects.portfolio.title": "Professional Portfolio",
       "projects.portfolio.desc": "This website itself, built with zero frameworks focusing on performance, accessibility, a custom design system (Obsidian Minimal), bilingual support (PT/EN), and responsive timelines.",
       "projects.portfolio.here": "You are here",
+      "projects.demo": "Demo ↗",
       "projects.viewDetails": "View details →",
       "projects.privatePlanned": "Private repository",
       "projects.githubPlanned": "GitHub release planned",
@@ -364,6 +370,11 @@
 
   const modalData = {
     "stock-rre": {
+      preview: {
+        light: "assets/previews/stock-rre-light.png",
+        dark: "assets/previews/stock-rre-dark.png",
+        alt: "Stock RRE"
+      },
       pt: {
         meta: "2025 · Sistema corporativo · Em produção",
         title: "Stock RRE: gestão de estoque e patrimônio",
@@ -396,6 +407,11 @@
       }
     },
     inspector: {
+      preview: {
+        light: "assets/previews/inspector-light.png",
+        dark: "assets/previews/inspector-dark.png",
+        alt: "Inspector"
+      },
       pt: {
         meta: "2026 · Sistema corporativo · Web / PWA · Em produção",
         title: "Inspector: inspeções de segurança do trabalho",
@@ -428,6 +444,11 @@
       }
     },
     kairus: {
+      preview: {
+        light: "assets/previews/kairus-light.png",
+        dark: "assets/previews/kairus-dark.png",
+        alt: "Kairus"
+      },
       pt: {
         meta: "2026 até o momento · Produto próprio e projeto acadêmico · Fase de testes",
         title: "Kairus: gestão financeira pessoal",
@@ -460,10 +481,15 @@
       }
     },
     trilha: {
+      preview: {
+        light: "assets/previews/trilha-light.png",
+        dark: "assets/previews/trilha-dark.png",
+        alt: "Trilha"
+      },
       pt: {
-        meta: "2026 · Projeto pessoal · Web local · MVP funcional",
+        meta: "2026 · Projeto pessoal · Web local · Publicado no GitHub",
         title: "Trilha: gestão e histórico de projetos",
-        overview: "Aplicação web local sem login para registrar, com data, tudo o que acontece em projetos pessoais e profissionais, mantendo banco local SQLite com histórico automático e backup em JSON.",
+        overview: "Aplicação web local sem login para registrar, com data, tudo o que acontece em projetos pessoais e profissionais, mantendo banco local SQLite com histórico automático, demonstração interativa online e backup em JSON.",
         featuresTitle: "Funcionalidades principais",
         features: [
           "Visão detalhada em 12 abas e cronograma Gantt com filtro global entre projetos pessoais e profissionais.",
@@ -473,12 +499,16 @@
         ],
         stackTitle: "Stack e ferramentas",
         tags: ["TypeScript", "React", "Vite", "React Router", "Fastify", "Zod", "SQLite (better-sqlite3)", "Drizzle ORM", "pdfmake", "Docker"],
-        note: "Projeto pessoal de uso local, em preparação para publicação no GitHub."
+        links: [
+          { label: "Abrir demo online ↗", href: "https://carlosdevj.github.io/trilha/" },
+          { label: "Ver repositório no GitHub ↗", href: "https://github.com/carlosdevj/trilha" }
+        ],
+        note: "Disponível no GitHub com demonstração interativa no GitHub Pages (dados fictícios em navegador ou ambiente limpo)."
       },
       en: {
-        meta: "2026 · Personal project · Local web · Working MVP",
+        meta: "2026 · Personal project · Local web · Published on GitHub",
         title: "Trilha: local project logbook and tracker",
-        overview: "Local-first web app without login to track dated events across personal and professional projects, backed by SQLite with automatic history logging and JSON backup/restore.",
+        overview: "Local-first web app without login to track dated events across personal and professional projects, backed by SQLite with automatic history logging, interactive online demo, and JSON backup/restore.",
         featuresTitle: "Core capabilities",
         features: [
           "12-tab project workspace and Gantt schedule with global personal/professional scope filter.",
@@ -488,10 +518,62 @@
         ],
         stackTitle: "Stack and tooling",
         tags: ["TypeScript", "React", "Vite", "React Router", "Fastify", "Zod", "SQLite (better-sqlite3)", "Drizzle ORM", "pdfmake", "Docker"],
-        note: "Local-first personal project, being prepared for publication on GitHub."
+        links: [
+          { label: "Open live demo ↗", href: "https://carlosdevj.github.io/trilha/" },
+          { label: "View GitHub repository ↗", href: "https://github.com/carlosdevj/trilha" }
+        ],
+        note: "Published on GitHub with an interactive GitHub Pages demo (sample browser data or clean workspace)."
+      }
+    },
+    "design-system": {
+      preview: {
+        light: "assets/previews/design-system-light.png",
+        dark: "assets/previews/design-system-dark.png",
+        alt: "Obsidian & Paper Minimal"
+      },
+      pt: {
+        meta: "v4.0.0 · 2026 · Design system · Publicado no GitHub",
+        title: "Obsidian & Paper Minimal (Design System)",
+        overview: "Design system arquitetônico e editorial com quatro temas verificados (Obsidian e Paper monocromáticos; Amethyst e Iris em violeta suave), geometria semântica de bordas (Sharp, Architectural e Soft) e modo de densidade compacta.",
+        featuresTitle: "Destaques de arquitetura e qualidade",
+        features: [
+          "Fonte única da verdade em tokens W3C DTCG (tokens.json) compilada automaticamente para tokens.css e preset Tailwind CSS.",
+          "Auditoria automatizada de 188 pares de contraste WCAG 2.2 AA (4.5:1) e 1.4.11 (3.0:1) nos 4 temas.",
+          "Suíte completa de componentes web e mobile (App Shell com 2 asides, Command Palette, Drawer, Bottom Sheet e Cards) em CSS + ESM zero-dependências.",
+          "6 páginas de demonstração cobrindo catálogo, dashboard analítico, app console, app mobile, landing page e documentação."
+        ],
+        stackTitle: "Tecnologias e ferramentas",
+        tags: ["W3C DTCG", "CSS Custom Properties", "JavaScript ESM", "Tailwind CSS Preset", "WCAG 2.2 AA", "Node.js Scripts", "Space Grotesk", "Inter"],
+        links: [
+          { label: "Ver repositório no GitHub ↗", href: "https://github.com/carlosdevj/design-system-cgmleal" }
+        ],
+        note: "Base visual utilizada no Trilha e neste portfólio, com documentação e scripts de verificação automatizados no GitHub."
+      },
+      en: {
+        meta: "v4.0.0 · 2026 · Design system · Published on GitHub",
+        title: "Obsidian & Paper Minimal (Design System)",
+        overview: "Architectural and editorial design system with four verified themes (monochrome Obsidian & Paper; soft violet Amethyst & Iris), semantic border-radius geometry (Sharp, Architectural, Soft), and compact density mode.",
+        featuresTitle: "Architecture & quality highlights",
+        features: [
+          "Single source of truth in W3C DTCG tokens (tokens.json) compiled automatically to tokens.css and a Tailwind CSS preset.",
+          "Automated contrast audit validating 188 WCAG 2.2 AA (4.5:1) and 1.4.11 (3.0:1) pairs across all 4 themes.",
+          "Full web and mobile component suite (2-aside App Shell, Command Palette, Drawer, Bottom Sheet, and Cards) in zero-dependency CSS + ESM.",
+          "6 demo pages covering catalog, analytical dashboard, SaaS app console, mobile app, editorial landing page, and 3-column docs."
+        ],
+        stackTitle: "Technologies and tooling",
+        tags: ["W3C DTCG", "CSS Custom Properties", "JavaScript ESM", "Tailwind CSS Preset", "WCAG 2.2 AA", "Node.js Scripts", "Space Grotesk", "Inter"],
+        links: [
+          { label: "View GitHub repository ↗", href: "https://github.com/carlosdevj/design-system-cgmleal" }
+        ],
+        note: "Visual foundation powering Trilha and this portfolio, with full documentation and automated verification scripts on GitHub."
       }
     },
     portfolio: {
+      preview: {
+        light: "assets/previews/portfolio-light.png",
+        dark: "assets/previews/portfolio-dark.png",
+        alt: "Portfólio Profissional"
+      },
       pt: {
         meta: "2026 · Projeto pessoal · Web · Em produção",
         title: "Portfólio Profissional (Obsidian Minimal)",
@@ -655,14 +737,33 @@
         </table>
       `;
     } else if (modalData[modalKey]) {
-      const entry = modalData[modalKey][currentLang];
+      const item = modalData[modalKey];
+      const entry = item[currentLang];
       modalMeta.textContent = entry.meta;
       modalTitle.textContent = entry.title;
 
-      const featuresHtml = entry.features.map((item) => `<li>${item}</li>`).join("");
+      const previewHtml = item.preview
+        ? `
+          <div class="modal-preview">
+            <img src="${item.preview.light}" alt="${item.preview.alt}" class="preview-img preview-img-light" width="1280" height="800" />
+            <img src="${item.preview.dark}" alt="${item.preview.alt}" class="preview-img preview-img-dark" width="1280" height="800" />
+          </div>
+        `
+        : "";
+
+      const featuresHtml = entry.features.map((feat) => `<li>${feat}</li>`).join("");
       const stackText = entry.tags.join(" · ");
+      const linksHtml = entry.links?.length
+        ? `<div class="modal-links">${entry.links
+            .map(
+              (link) =>
+                `<a href="${link.href}" target="_blank" rel="noreferrer" class="btn btn-secondary btn-small">${link.label}</a>`
+            )
+            .join("")}</div>`
+        : "";
 
       modalBody.innerHTML = `
+        ${previewHtml}
         <div>
           <p class="item-body">${entry.overview}</p>
         </div>
@@ -674,6 +775,7 @@
           <p class="modal-section-title">${entry.stackTitle}</p>
           <p class="item-body">${stackText}</p>
         </div>
+        ${linksHtml}
         <p class="meta-line">${entry.note}</p>
       `;
     } else {
