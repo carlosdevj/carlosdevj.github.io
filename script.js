@@ -48,6 +48,7 @@
       "projects.portfolio.desc": "Esta própria página, construída sem frameworks com foco em desempenho, acessibilidade, design system próprio (Obsidian Minimal), suporte bilíngue (PT/EN) e linhas do tempo responsivas.",
       "projects.portfolio.here": "Você está aqui",
       "projects.demo": "Demo ↗",
+      "projects.noPreview": "Sem imagem disponível",
       "projects.viewDetails": "Ver detalhes →",
       "projects.privatePlanned": "Repositório privado",
       "projects.githubPlanned": "Publicação no GitHub prevista",
@@ -216,6 +217,7 @@
       "projects.portfolio.desc": "This website itself, built with zero frameworks focusing on performance, accessibility, a custom design system (Obsidian Minimal), bilingual support (PT/EN), and responsive timelines.",
       "projects.portfolio.here": "You are here",
       "projects.demo": "Demo ↗",
+      "projects.noPreview": "No image available",
       "projects.viewDetails": "View details →",
       "projects.privatePlanned": "Private repository",
       "projects.githubPlanned": "GitHub release planned",
@@ -370,11 +372,6 @@
 
   const modalData = {
     "stock-rre": {
-      preview: {
-        light: "assets/previews/stock-rre-light.png",
-        dark: "assets/previews/stock-rre-dark.png",
-        alt: "Stock RRE"
-      },
       pt: {
         meta: "2025 · Sistema corporativo · Em produção",
         title: "Stock RRE: gestão de estoque e patrimônio",
@@ -407,11 +404,6 @@
       }
     },
     inspector: {
-      preview: {
-        light: "assets/previews/inspector-light.png",
-        dark: "assets/previews/inspector-dark.png",
-        alt: "Inspector"
-      },
       pt: {
         meta: "2026 · Sistema corporativo · Web / PWA · Em produção",
         title: "Inspector: inspeções de segurança do trabalho",
@@ -444,11 +436,6 @@
       }
     },
     kairus: {
-      preview: {
-        light: "assets/previews/kairus-light.png",
-        dark: "assets/previews/kairus-dark.png",
-        alt: "Kairus"
-      },
       pt: {
         meta: "2026 até o momento · Produto próprio e projeto acadêmico · Fase de testes",
         title: "Kairus: gestão financeira pessoal",
